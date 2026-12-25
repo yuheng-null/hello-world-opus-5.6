@@ -1,0 +1,6 @@
+numpy>=2.1
+scipy>=1.16
+soundfile>=0.12
+tinysoundfont>=1.4
+imageio-ffmpeg>=0.5
+Pillow>=10.0

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>HELLO WORLD — Claude Opus 5.6</title>
+<style>
+  @font-face { font-family: 'Instrument Serif'; src: url('/assets/fonts/InstrumentSerif-Regular.ttf'); font-weight: 400; font-style: normal; }
+  @font-face { font-family: 'Instrument Serif'; src: url('/assets/fonts/InstrumentSerif-Italic.ttf'); font-weight: 400; font-style: italic; }
+  @font-face { font-family: 'Noto Serif SC'; src: url('/assets/fonts/NotoSerifSC-VF.ttf'); font-weight: 200 900; font-style: normal; }
+  @font-face { font-family: 'Noto Sans SC'; src: url('/assets/fonts/NotoSansSC-VF.ttf'); font-weight: 100 900; font-style: normal; }
+  @font-face { font-family: 'Space Grotesk'; src: url('/assets/fonts/SpaceGrotesk%5Bwght%5D.ttf'); font-weight: 300 700; font-style: normal; }
+  @font-face { font-family: 'JetBrains Mono'; src: url('/assets/fonts/JetBrainsMono%5Bwght%5D.ttf'); font-weight: 100 800; font-style: normal; }
+  html, body { margin: 0; padding: 0; background: #000; overflow: hidden; width: 100%; height: 100%; }
+  canvas { display: block; position: absolute; left: 0; top: 0; }
+  #gl, #ui { visibility: hidden; }
+  #out { width: 100vw; height: 56.25vw; max-height: 100vh; object-fit: contain; }
+  #boot { position: fixed; left: 24px; bottom: 16px; color: #e0805f; font: 13px monospace; }
+</style>
+</head>
+<body>
+<canvas id="gl" width="1920" height="1080"></canvas>
+<canvas id="ui" width="1920" height="1080"></canvas>
+<canvas id="out" width="1920" height="1080"></canvas>
+<div id="boot">loading…</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

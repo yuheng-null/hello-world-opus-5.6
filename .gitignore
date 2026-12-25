@@ -1,0 +1,26 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Temporary workspace, logs & preview snaps
+tmp/
+
+# Large rendered media binaries (exceed GitHub 100 MB file limit; regenerate locally)
+out/
+render/segments/
+render/_video_concat.mp4
+audio/*.wav
+*.mp4
+*.wav
+
+# Unused / proprietary system fonts not referenced by src/index.html
+assets/fonts/bahnschrift.ttf
+assets/fonts/CascadiaMono.ttf
+assets/fonts/CormorantGaramond*.ttf
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
